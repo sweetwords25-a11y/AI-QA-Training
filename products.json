@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Watch",
+        "price": 150,
+        "qty": 5
+    },
+    {
+        "name": "Bag",
+        "price": 200,
+        "qty": 0
+    }
+]

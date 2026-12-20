@@ -1,0 +1,18 @@
+product_name = ""
+product_price = 0
+product_qty = 2
+
+if product_price > 0:
+    print("Price validation passed")
+else:
+    print("Price validation failed")
+
+if product_qty > 0:
+    print("Quantity validation passed")
+else:
+    print("Quantity validation failed")
+
+if product_name != "":
+    print("Product name validation passed")
+else:
+    print("Product name validation failed")
